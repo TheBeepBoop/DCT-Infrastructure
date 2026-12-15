@@ -1,0 +1,26 @@
+{
+  "id": "DCT_TVAndBotStation",
+  "name": "TV and Bot Station",
+  "version": "1.1.0",
+  "author": "TheBeepBoop",
+  "description": "A live Infrastructure page (power, cooling, water, network) in the Agent Ops console and on the wall TV, and a Find machines search in bot station windows.",
+  "min_modkit": "0.2.1",
+  "multiplayer": "any",
+  "settings": [
+    { "key": "MonitorMode", "type": "choice", "default": "Off",
+      "label": "Wall TV at start",
+      "help": "Ctrl+T switches it in game.",
+      "options": [
+        { "value": "Off", "label": "Off (the game's own screen)" },
+        { "value": "Ops", "label": "Ops (the game's screen under a tab strip)" },
+        { "value": "Infrastructure", "label": "Infrastructure" },
+        { "value": "Rotate", "label": "Rotate between Ops and Infrastructure" }
+      ] },
+    { "key": "MonitorRotateSeconds", "type": "number", "default": 20, "min": 5, "max": 300, "step": 5, "unit": "s",
+      "label": "Rotate every" },
+    { "key": "ConsoleTab", "type": "bool", "default": true,
+      "label": "Infrastructure page in the Agent Ops console" },
+    { "key": "BotSearchEnabled", "type": "bool", "default": true,
+      "label": "Find machines in bot station windows" }
+  ]
+}
